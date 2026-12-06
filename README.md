@@ -137,7 +137,7 @@ The report uses a star-style model with the following tables:
 ## Author
 
 **Your Name**
-[LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+[LinkedIn](linkedin.com/in/aratrika-basu-11985b44b) · [GitHub](https://github.com/Aratrikabasu2026)
 
 ---
 
