@@ -2,9 +2,13 @@
 
 An interactive **Power BI** dashboard that analyzes advertising performance across **Facebook** and **Instagram** (Meta platforms). It brings campaign spend, audience demographics, geography and time-based engagement trends into one place, so you can see what is working and who it is working for.
 
-![Dashboard preview](images/dashboard-preview.png)
-<!-- Add a screenshot of each page to /images and update the paths above -->
+## Preview
 
+### Facebook
+![Facebook dashboard](facebook-page.png)
+
+### Instagram
+![Instagram dashboard](instagram-page.png)
 ---
 
 ## Table of Contents
